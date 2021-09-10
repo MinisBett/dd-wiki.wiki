@@ -1,0 +1,1 @@
+LevelSensivity = (80 - (60 / 10 * (GameBase.Instance.Context.CurrentDiff.Difficulty.Sensivity)));
